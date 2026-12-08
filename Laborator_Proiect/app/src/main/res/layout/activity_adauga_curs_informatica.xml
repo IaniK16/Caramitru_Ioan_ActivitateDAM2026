@@ -1,86 +1,194 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:background="#F3F5FA"
+    android:fillViewport="true">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:padding="20dp">
+        android:padding="22dp">
+
+        <!-- HEADER -->
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Adauga Curs Informatica"
+            android:text="AroundTime"
+            android:textColor="#243B67"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:layout_marginTop="18dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Organizează-ți timpul și dezvoltă-ți cunoștințele."
+            android:textColor="#78849A"
+            android:textSize="14sp"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="26dp" />
+
+        <!-- TITLE -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Adaugă un curs"
+            android:textColor="#243B67"
             android:textSize="24sp"
-            android:layout_marginBottom="16dp" />
+            android:textStyle="bold" />
 
-        <EditText
-            android:id="@+id/etNumeCurs"
+        <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:minHeight="48dp"
-            android:hint="Nume curs"
-            android:inputType="text"
-            android:importantForAutofill="no"
-            android:layout_marginTop="8dp" />
+            android:text="Completează informațiile despre cursul tău."
+            android:textColor="#78849A"
+            android:textSize="14sp"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="18dp" />
 
-        <EditText
-            android:id="@+id/etProfesor"
+        <!-- FORM CARD -->
+
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:minHeight="48dp"
-            android:hint="Profesor"
-            android:inputType="textPersonName"
-            android:importantForAutofill="no"
-            android:layout_marginTop="8dp" />
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="#FFFFFF">
 
-        <CheckBox
-            android:id="@+id/cbObligatoriu"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:minHeight="48dp"
-            android:text="Curs obligatoriu"
-            android:layout_marginTop="8dp" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Informații generale"
+                android:textColor="#243B67"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="12dp" />
 
-        <RadioButton
-            android:id="@+id/rbOnline"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:minHeight="48dp"
-            android:text="Curs online"
-            android:layout_marginTop="8dp" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Denumirea cursului"
+                android:textColor="#52617A"
+                android:textSize="13sp" />
 
-        <Spinner
-            android:id="@+id/spinnerCredite"
-            android:layout_width="match_parent"
-            android:layout_height="48dp"
-            android:layout_marginTop="8dp" />
+            <EditText
+                android:id="@+id/etNumeCurs"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:hint="Ex: Programare Java"
+                android:inputType="text"
+                android:importantForAutofill="no"
+                android:padding="12dp"
+                android:textSize="14sp"
+                android:backgroundTint="#526DB0"
+                android:layout_marginBottom="14dp" />
 
-        <RatingBar
-            android:id="@+id/ratingBar"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:numStars="5"
-            android:stepSize="1"
-            android:layout_marginTop="8dp" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Profesor"
+                android:textColor="#52617A"
+                android:textSize="13sp" />
 
-        <Switch
-            android:id="@+id/swActiv"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:minHeight="48dp"
-            android:text="Curs activ"
-            android:layout_marginTop="8dp" />
+            <EditText
+                android:id="@+id/etProfesor"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:hint="Numele profesorului"
+                android:inputType="textPersonName"
+                android:importantForAutofill="no"
+                android:padding="12dp"
+                android:textSize="14sp"
+                android:backgroundTint="#526DB0"
+                android:layout_marginBottom="16dp" />
+
+            <!-- OPTIONS -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Detalii curs"
+                android:textColor="#243B67"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp" />
+
+            <CheckBox
+                android:id="@+id/cbObligatoriu"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Curs obligatoriu"
+                android:textColor="#34435D"
+                android:buttonTint="#526DB0" />
+
+            <RadioButton
+                android:id="@+id/rbOnline"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Curs online"
+                android:textColor="#34435D"
+                android:buttonTint="#526DB0" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Număr de credite"
+                android:textColor="#52617A"
+                android:textSize="13sp"
+                android:layout_marginTop="12dp" />
+
+            <Spinner
+                android:id="@+id/spinnerCredite"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:backgroundTint="#526DB0" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Dificultatea cursului"
+                android:textColor="#52617A"
+                android:textSize="13sp"
+                android:layout_marginTop="18dp" />
+
+            <RatingBar
+                android:id="@+id/ratingBar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:numStars="5"
+                android:stepSize="1"
+                android:rating="3"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="16dp" />
+
+            <Switch
+                android:id="@+id/swActiv"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Curs activ"
+                android:textColor="#34435D"
+                android:buttonTint="#526DB0" />
+
+        </LinearLayout>
+
+        <!-- SAVE BUTTON -->
 
         <Button
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:minHeight="48dp"
-            android:text="Salveaza"
+            android:layout_height="58dp"
+            android:text="Salvează cursul"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#345B9A"
             android:onClick="culegeDate"
-            android:layout_marginTop="16dp" />
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="24dp" />
 
     </LinearLayout>
 

@@ -1,43 +1,168 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:id="@+id/main"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:padding="20dp">
+    android:background="#F3F5FA"
+    android:fillViewport="true">
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Cursuri Informatica"
-        android:textSize="22sp" />
-
-    <Button
+    <LinearLayout
+        android:id="@+id/main"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:onClick="deschideAdaugare"
-        android:text="Adauga curs" />
+        android:orientation="vertical"
+        android:padding="22dp">
 
-    <Button
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:onClick="deschideLista"
-        android:text="Vezi cursuri" />
+        <!-- HEADER -->
 
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="AroundTime"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="#243B67"
+            android:layout_marginTop="24dp" />
 
-    <Button
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Vezi imagini"
-        android:onClick="deschideImagini" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Organizează-ți timpul. Investește în tine."
+            android:textSize="15sp"
+            android:textColor="#78849A"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="30dp" />
 
+        <!-- WELCOME CARD -->
 
-    <TextView
-        android:id="@+id/tvRezultat"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Niciun curs salvat"
-        android:textSize="18sp"
-        android:layout_marginTop="20dp" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="22dp"
+            android:background="#243B67"
+            android:layout_marginBottom="28dp">
 
-</LinearLayout>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TIME IS YOURS"
+                android:textColor="#B9CCF5"
+                android:textStyle="bold"
+                android:textSize="12sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Fă loc lucrurilor importante."
+                android:textColor="#FFFFFF"
+                android:textSize="23sp"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Gestionează-ți cursurile și urmărește-ți progresul într-un singur loc."
+                android:textColor="#D8E1F2"
+                android:textSize="14sp"
+                android:layout_marginTop="8dp" />
+
+        </LinearLayout>
+
+        <!-- MENU -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Spațiul tău de lucru"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#243B67"
+            android:layout_marginBottom="14dp" />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="＋  Adaugă un curs"
+            android:textSize="15sp"
+            android:textAllCaps="false"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#526DB0"
+            android:onClick="deschideAdaugare"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="Catalogul meu"
+            android:textSize="15sp"
+            android:textAllCaps="false"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#526DB0"
+            android:onClick="deschideLista"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="Galeria mea"
+            android:textSize="15sp"
+            android:textAllCaps="false"
+            android:textStyle="bold"
+            android:textColor="#345B9A"
+            android:backgroundTint="#DCE6F7"
+            android:onClick="deschideImagini"
+            android:layout_marginBottom="28dp" />
+
+        <!-- ACTIVITY -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Activitatea ta"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#243B67"
+            android:layout_marginBottom="12dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="#FFFFFF">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cursuri salvate"
+                android:textColor="#78849A"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/tvRezultat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Niciun curs salvat"
+                android:textColor="#243B67"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="AroundTime  •  Make every moment count."
+            android:textColor="#9AA5B5"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:layout_marginTop="28dp"
+            android:layout_marginBottom="16dp" />
+
+    </LinearLayout>
+
+</ScrollView>

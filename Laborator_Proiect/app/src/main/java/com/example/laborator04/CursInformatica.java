@@ -1,10 +1,17 @@
-
 package com.example.laborator04;
 
 import android.os.Parcel;
 import android.os.Parcelable;
 
+import androidx.room.Entity;
+import androidx.room.PrimaryKey;
+import androidx.room.Ignore;
+
+@Entity(tableName = "cursuri")
 public class CursInformatica implements Parcelable {
+
+    @PrimaryKey(autoGenerate = true)
+    private int id;
 
     private String numeCurs;
     private String profesor;
@@ -12,8 +19,9 @@ public class CursInformatica implements Parcelable {
     private boolean obligatoriu;
     private float dificultate;
 
-    public CursInformatica(String numeCurs, String profesor, int numarCredite,
-                           boolean obligatoriu, float dificultate) {
+    public CursInformatica(String numeCurs, String profesor,
+                           int numarCredite, boolean obligatoriu,
+                           float dificultate) {
         this.numeCurs = numeCurs;
         this.profesor = profesor;
         this.numarCredite = numarCredite;
@@ -21,7 +29,9 @@ public class CursInformatica implements Parcelable {
         this.dificultate = dificultate;
     }
 
+    @Ignore
     protected CursInformatica(Parcel in) {
+        id = in.readInt();
         numeCurs = in.readString();
         profesor = in.readString();
         numarCredite = in.readInt();
@@ -41,6 +51,14 @@ public class CursInformatica implements Parcelable {
                     return new CursInformatica[size];
                 }
             };
+
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
 
     public String getNumeCurs() {
         return numeCurs;
@@ -78,6 +96,7 @@ public class CursInformatica implements Parcelable {
 
     @Override
     public void writeToParcel(Parcel dest, int flags) {
+        dest.writeInt(id);
         dest.writeString(numeCurs);
         dest.writeString(profesor);
         dest.writeInt(numarCredite);
